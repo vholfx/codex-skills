@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ship"
+  short_description: "Push task changes and close the worktree."
+  default_prompt: "Use $fd:ship to ship the current task to main and verify all push destinations."

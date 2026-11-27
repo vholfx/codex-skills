@@ -37,6 +37,7 @@ The plugin name is `fd`, so skills are exposed as `fd:<skill>`.
 | `fd:proceed` | Execute agreed work; `yolo` runs hands-off locally, while `yolo end to end` or `yolo all the way` completes the established delivery workflow. |
 | `fd:state` | Manage durable session context and findings. |
 | `fd:git` | Repository lifecycle operations and project-specific Git workflow macros. |
+| `fd:ship` | Say “ship it” to commit the task, merge to `main`, push to all origins, and close the worktree. On `main`, commit and push directly. |
 | `fd:rapid-fire` | Back-to-back lightweight changes with narrow verification. |
 | `fd:prototype` | Build tiny functional local app POCs for approval without full materialization. |
 
