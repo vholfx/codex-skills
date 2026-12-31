@@ -1,0 +1,4 @@
+interface:
+  display_name: "Confirm"
+  short_description: "Check your understanding before acting."
+  default_prompt: "Use $fd:confirm to explain my request in your own words and ask about anything unclear or needing my decision."

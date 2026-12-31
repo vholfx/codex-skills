@@ -25,6 +25,7 @@ The plugin name is `fd`, so skills are exposed as `fd:<skill>`.
 
 | Skill | Purpose |
 | --- | --- |
+| `fd:confirm` | Explain the request in your own words, ask about anything unclear, and wait for confirmation before acting. |
 | `fd:refine` | Clarify vague wording into a read-only requirement brief before solution design. |
 | `fd:improve-architecture` | Audit evidence-backed code smells or find deepening architecture opportunities. |
 | `fd:zoom-out` | Step back from unfamiliar code and map the relevant modules, callers, and domain vocabulary. |
@@ -42,6 +43,12 @@ The plugin name is `fd`, so skills are exposed as `fd:<skill>`.
 | `fd:prototype` | Build tiny functional local app POCs for approval without full materialization. |
 
 ## Usage Examples
+
+### Confirm
+
+```text
+$fd:confirm Tell me what you understood about my request and ask about anything that needs my decision.
+```
 
 ### Refinement
 
